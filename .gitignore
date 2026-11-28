@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+models/*.keras
+models/*.h5
+models/*.json
+registered_users/*
+!registered_users/.gitkeep
+dataset/att_faces/*
+!dataset/att_faces/.gitkeep
